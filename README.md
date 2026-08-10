@@ -10,8 +10,8 @@
 이용자 보호: 불법 업체 식별법 및 피해 예방 수칙 공유
 
 🔗 공식 채널 바로가기
-공식 홈페이지: https://pmang-m.isweb.co.kr/
+피망머니상 공식 홈페이지: https://pmangmoneymarket.isweb.co.kr/
 
-시세 안내센터: https://hangame-m.isweb.co.kr/
+피망머니 시세 안내센터: https://pmangmoneymarket.isweb.co.kr/
 
 본 가이드는 건전한 게임 문화 정착을 위해 제작되었습니다.
