@@ -1,5 +1,7 @@
-# pmang-money-safe-guide
-2026 피망머니상 실시간 시세 및 안전 거래 가이드 (베리머니 공식 파트너)
+<img width="1254" height="1254" alt="피망머니상" src="https://github.com/user-attachments/assets/af7581b3-90fa-4456-83db-ffead6577d35" />
+
+
+2026 피망머니상 실시간 시세 및 안전 거래 가이드 (피망머니 공식 파트너)
 본 저장소는 피망 포커, 슬롯, 홀덤 유저들을 위한 공식 시세 정보와 먹튀 예방 가이드를 제공합니다.
 
 📊 실시간 서비스 안내
@@ -10,8 +12,8 @@
 이용자 보호: 불법 업체 식별법 및 피해 예방 수칙 공유
 
 🔗 공식 채널 바로가기
-피망머니상 공식 홈페이지: https://pmangmoneymarket.isweb.co.kr/
+피망머니상 공식 홈페이지: https://pmangmarket.com/
 
-피망머니 시세 안내센터: https://pmangmoneymarket.isweb.co.kr/
+피망머니 시세 안내센터: https://xn--hz2bnb589hfuf.isweb.co.kr/
 
 본 가이드는 건전한 게임 문화 정착을 위해 제작되었습니다.
